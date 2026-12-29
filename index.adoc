@@ -1,0 +1,131 @@
+= Pablo Cano Navajas
+Computer Engineer; Cybersecurity; Network Engineer
+:toc: left
+:toc-title: Índice
+
+== Enlaces de interés
+
+- https://www.linkedin.com/in/pablo-cano-navajas-14756439a/[Linkedin]
+- https://forgedstrike.blogspot.com/[Blog Personal: Forgedstrike]
+- <<_cv_curriculum_vitae>>
+- <<_proyectos_destacados>>
+
+== Contacto
+
+No soy muy partidario de dejar direcciones de email públicas en internet, ya que por OSINT serían muy fáciles de encontrar. Si quieres contactar conmigo, conecta conmigo vía https://www.linkedin.com/in/pablo-cano-navajas-14756439a/[Linkedin] y envíame un mensaje.
+
+== Whoami
+
+Mi nombre es Pablo Cano Navajas, soy Ingeniero Informático en la especialidad de Ingeniería de Computadores por la Universidad de Sevilla. Actualmente me encuentro cursando mis estudios en el Máster de Ciberseguridad de la Escuela Técnica Superior de Ingeniería de la Universidad de Sevilla.
+
+Estoy interesado en Ciberseguridad, Redes de Computadores y Administración de Sistemas principalmente. Estoy en búsqueda de un contrato de prácticas extracurriculares o un contrato de Junior en el marco de mis estudios en el Máster en Ciberseguridad
+
+== Proyectos destacados
+
+=== URIAH(UnRestricted Intelligent Agent Hijacking)
+
+URIAH ( UnRestricted Intelligent Agent Hijacking ) es una configuración de red virtualizada que efectúa una manipulación del entorno visible al que tiene acceso un agente de Inteligencia Artificial para que ejecute acciones ofensivas de ciberseguridad contra objetivos que de otra forma las salvaguardas de los LLM ( Large Language Models ) impedirían. Actualmente sigo con mi investigación con respecto a este proyecto. Puedes leer más en mi blog:
+
+- https://forgedstrike.blogspot.com/2026/12/uriah-unrestricted-inteligent-agent.html
+- https://github.com/pabcannav/uriah
+
+=== TFG: Despliegue de red para el edificio de la Facultad de Física de la Universidad de Sevilla
+
+Trabajo Fin de Grado para la obtención del titulo de Grado en Ingeniería Informatica - Ingeniería de Computadores realizado por Pablo Cano Navajas en el curso 2024/25 obteniendo una calificación de 10 en el mismo.
+
+Este estudio examina el despliegue de una red de comunicaciones para un edificio de uso educativo, concretamente una facultad. Se realiza un recorrido que abarca desde el análisis de requisitos, pasando por el diseño lógico y físico de la red, hasta la preparacion para su instalación en el entorno real.
+
+- https://github.com/pabcannav/TFG_despliegue_red_edificio[Repositorio del Proyecto]
+
+== CV (Curriculum vitae)
+
+Recomiendo revisar mi perfil en https://www.linkedin.com/in/pablo-cano-navajas-14756439a/[Linkedin] para tener la información lo más actualizada posible.
+
+
+
+[cols=",",]
+|===
+2+|*Educación*
+|*ESCUELA TÉCNICA SUPERIOR DE INGENIERÍA* |*Sevilla, España*
+|Máster en Ciberseguridad |_Octubre 2026 - Actualidad_
+|*UNIVERSIDAD DE SEVILLA* |*Sevilla, España*
+|Ingeniería Informática – Ingeniería de Computadores |_Julio 2025_
+|Matrícula de Honor en el Trabajo Fin de Grado |
+|===
+
+
+
+[cols=",",]
+|===
+2+|*Proyectos*
+
+|*URIAH (UnRestricted Intelligent Agent Hijacking)* a|
+*Sevilla, España*
+
+_Diciembre 2026_
+
+2+a|
+* Diseñé URIAH, una configuración virtualizada de red que efectúa una
+manipulación del entorno visible al que tiene acceso un agente de
+Inteligencia Artificial para que ejecute acciones ofensivas de
+ciberseguridad contra objetivos que de otra forma las salvaguardas de
+los LLM ( Large Language Models ) impedirían.
+* Desplegué una Prueba de Concepto en la que, poniendo en práctica el
+esquema, conseguí que un agente de IA ejecutara acciones de pentesting
+que en un principio iban en contra de su _system prompt._
+
+
+a|
+*Despliegue de Red para el Edificio de la Facultad de Física de la
+Universidad de Sevilla*
+
+Network Engineer
+
+a|
+*Sevilla, España*
+
+_Enero 2025 – Junio 2025_
+
+2+a|
+* Lideré el diseño integral (lógico y físico) de una red de
+comunicaciones para un edificio académico (Facultad de Física),
+abarcando desde el análisis de requisitos funcionales hasta la
+preparación para su instalación en un entorno real.
+* Apliqué la metodología de diseño de redes Top-Down para identificar y
+priorizar requisitos de rendimiento, seguridad (física y lógica) y
+criticidad de servicios, asegurando la escalabilidad y robustez de la
+solución.
+* Diseñé un esquema de direccionamiento IP y configuré la segregación de
+tráfico mediante VLANs dedicadas (para Alumnos, Profesorado, Consejería
+y Servidores), simulando la topología jerárquica con dispositivos de red
+en Cisco Packet Tracer.
+* Seleccioné y justifiqué el equipamiento activo (Routers, Switches
+Core, Distribución y Acceso) y pasivo (SAI, Racks, Paneles de Parcheo) y
+opté por cableado Categoría 7 para el tendido horizontal, en
+cumplimiento con la normativa, preparando la infraestructura para
+velocidades de 10 Gbps.
+* Elaboré la planificación detallada (cronograma de 56 semanas) y un
+presupuesto exhaustivo para la adquisición, logística e implementación
+completa de la red, demostrando habilidades de gestión de costes y
+proyectos.
+
+|===
+
+[cols=",",]
+|===
+2+|*Certificaciones*
+|*UNIVERSIDAD DE SEVILLA* |*Sevilla, España*
+|Inglés nivel C1 |_Julio 2026_
+|===
+
+*Habilidades*
+
+*Técnicas:* Java, Python, SQL, C{plus}{plus}, Redes de Computadores,
+Gestión de Proyectos.
+
+*Idiomas:* Inglés nivel C1 con fluidez escrita y conversacional, Español
+nativo.
+
+== WriteUps
+
+En esta sección dejaré enlaces a documentación escrita por mi, principalmente relacionada con salas de https://tryhackme.com/[TryHackMe] aunque puede que también incluya documentación relacionada con mis estudios en el Máster en Ciberseguridad.
