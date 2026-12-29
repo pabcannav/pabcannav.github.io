@@ -129,3 +129,13 @@ nativo.
 == WriteUps
 
 En esta sección dejaré enlaces a documentación escrita por mi, principalmente relacionada con salas de https://tryhackme.com/[TryHackMe] aunque puede que también incluya documentación relacionada con mis estudios en el Máster en Ciberseguridad.
+
+- https://github.com/pabcannav/writeups[Repositorio]
+
+=== Jr Pentester - TryHackMe
+
+* https://github.com/pabcannav/writeups/tree/main/jrPentester/penetrationTestingFundations[Penetration Testing Fundations]
+
+** https://github.com/pabcannav/writeups/tree/main/jrPentester/penetrationTestingFundations/guidedpentestweb[Guided Pentest Web]
+
+** https://github.com/pabcannav/writeups/tree/main/jrPentester/penetrationTestingFundations/guidedpentestinfrastructure[Guided Pentest Infrastructure]
