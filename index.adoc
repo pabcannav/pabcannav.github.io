@@ -3,12 +3,24 @@ Computer Engineer; Cybersecurity; Network Engineer
 :toc: left
 :toc-title: Índice
 
-== Enlaces de interés
+== Sobre el sitio web
+
+No es el website más vistoso que vas a ver ni es su objetivo. En la carrera me enseñaron que al hacer presentaciones tenían que ser claras y concisas. La misma filosofía tiene esta web.
+
+Dependiendo de si la visitas desde un ordenador o un dispositivo móvil el Índice aparecerá a la izquierda o al principio del sitio. Es útil! Utilizalo.
+
+=== Sobre cada sección
+
+ - <<_contacto>>: Cómo contactar conmigo.
+ - <<_whoami>>: Quién soy.
+ - <<_proyectos_destacados>>: Como su nombre indica, proyectos que considero importantes.
+ - <<_cv_curriculum_vitae>>: Mi CV.
+ - <<_writeups>>: Documentación de diversa índole.
+
+=== Enlaces de interés
 
 - https://www.linkedin.com/in/pablo-cano-navajas-14756439a/[Linkedin]
 - https://forgedstrike.blogspot.com/[Blog Personal: Forgedstrike]
-- <<_cv_curriculum_vitae>>
-- <<_proyectos_destacados>>
 
 == Contacto
 
