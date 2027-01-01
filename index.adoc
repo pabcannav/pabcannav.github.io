@@ -151,3 +151,7 @@ En esta sección dejaré enlaces a documentación escrita por mi, principalmente
 ** https://github.com/pabcannav/writeups/tree/main/jrPentester/penetrationTestingFundations/guidedpentestweb[Guided Pentest Web]
 
 ** https://github.com/pabcannav/writeups/tree/main/jrPentester/penetrationTestingFundations/guidedpentestinfrastructure[Guided Pentest Infrastructure]
+
+** https://github.com/pabcannav/writeups/blob/main/jrPentester/penetrationTestingFundations/cyberKillChain/cyberKillChain.md[Cyber Kill Chain]
+
+** https://github.com/pabcannav/writeups/blob/main/jrPentester/penetrationTestingFundations/penetrationTestingFrameworks/penetrationTestingFrameworks.md[Penetration Testing Frameworks]
